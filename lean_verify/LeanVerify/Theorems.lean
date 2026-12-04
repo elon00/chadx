@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms chadx_reentrancy_blocked
+#print axioms chadx_underpaid_rejected
+#print axioms chadx_zero_owner_rejected
+#print axioms chadx_mint_preserves_cap
+#print axioms chadx_mint_conserves_supply_diff
+end LeanVerify
